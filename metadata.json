@@ -1,0 +1,6 @@
+{
+  "name": "SV-MWMS",
+  "description": "Student Violation Monitoring System with live camera QR scanning, violation point tracking, and role-based school discipline management.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
